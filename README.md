@@ -1,2 +1,2 @@
-# digitalhairclipv1
-A small project introducing myself to hardware and wiring -- a digital display on a hairclip! 
+# Digital Hairclip | V1
+This baby project is a sort of exploratory process I went through to teach myself wiring + hardware as I began stepping into my larger CGM project. That being said, this hairclip only begged for really simple wire joints whilst also covering lots of different skills for you to practice, which is why I think this is a great project to reference if you're also just getting started! Using it is simple -- clip it onto your hair, and switch it on every once in a while (its powered by a 300mah LiPo battery, so be conservative with how you're using it!).
