@@ -1,4 +1,3 @@
-// Generated from pixil-gif-drawing_3.gif — cropped to the bunnies: 53x20, 3 frames, 1 = bunny pixel
 #pragma once
 #include <stdint.h>
 #define ANIM_W 53
