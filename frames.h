@@ -1,4 +1,4 @@
-# cropped og image
+// cropped og image
 #pragma once
 #include <stdint.h>
 #define ANIM_W 53
