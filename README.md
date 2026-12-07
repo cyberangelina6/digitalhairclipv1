@@ -8,7 +8,7 @@ firmware/bunny_clip/frames.h	Animation frames as 1-bit C arrays (53x20 px, 3 fra
 art/pixil-gif-drawing_3.gif	Original 75x25 bunny animation, drawn in Pixilart.
 bom.csv	Bill of materials, with a link and ownership status for each item.
 
-There are no custom CAD parts and no custom PCB. Both clips use off-the-shelf boards mounted on off-the-shelf hair clips, with the electronics left exposed. The wiring is point-to-point (see below).
+There are no custom CAD parts and no custom PCB. The clip uses off-the-shelf boards mounted on off-the-shelf hair clips, with the electronics left exposed. The wiring is point-to-point (see below).
 
 # Hardware
 
