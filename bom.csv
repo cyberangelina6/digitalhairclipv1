@@ -1,9 +1,8 @@
-Item_ID,Item_Name,Qty,UOM,Ownership_Status,Link
-BOM-001,LilyGO T-Display S3 (LCD version 320x170),1,ea,Need to buy,
+BOM-001,LilyGO T-Display S3 (LCD version 320x170),1,ea,Need to buy,https://www.lilygo.cc/CsVsMu
 BOM-002,300 mAh LiPo battery (LP402535) with bare wires,1,ea,Need to buy,
-BOM-003,SparkFun USB LiPoly charger (100 mA mod),1,ea,Need to buy,
-BOM-004,JST-PH battery connector lead,1,ea,Need to buy,
-BOM-005,Inline push-button switch cable,1,ea,Need to buy,
+BOM-003,SparkFun USB LiPoly charger (100 mA mod),1,ea,Need to buy,https://www.sparkfun.com/sparkfun-usb-lipoly-charger-single-cell.html
+BOM-004,JST-PH battery connector lead,1,ea,Need to buy,https://www.adafruit.com/products/261
+BOM-005,Inline push-button switch cable (JST-PH),1,ea,Need to buy,https://www.adafruit.com/products/3064
 BOM-006,Rustproof alligator hair clip (Bantoye),1,ea,Need to buy,https://www.amazon.ca/dp/B07D52FVNJ
 BOM-007,Alligator barrette sectioning hair clip,1,ea,Need to buy,https://www.amazon.ca/dp/B0D8SDW84D
 BOM-008,USB-C cable,1,ea,Already owned,
@@ -11,4 +10,4 @@ BOM-009,Soldering iron,1,ea,Already owned,
 BOM-010,Solder,1,ea,Already owned,
 BOM-011,Kapton tape,1,ea,Need to buy,
 BOM-012,Electrical tape,1,ea,Already owned,
-BOM-013,Glue (to secure battery and boards),1,ea,Already owned,
+BOM-013,Glue (to secure battery and board),1,ea,Already owned,
