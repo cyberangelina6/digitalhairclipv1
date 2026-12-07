@@ -50,3 +50,9 @@ Adjust S (the scale factor) in bunny_clip.ino so the animation fits on the 320x1
 
 # Bill of materials
 See bom.csv. Each item lists its quantity, whether it was already owned, and a link.
+
+# Final Look [V1, V2]
+<img width="631" height="763" alt="Screenshot 2026-12-07 at 6 55 49 PM" src="https://github.com/user-attachments/assets/d4d7c2fc-dd78-4998-9f44-c3abbd26a5cc" />
+<img width="631" height="766" alt="Screenshot 2026-12-07 at 6 56 09 PM" src="https://github.com/user-attachments/assets/084e9631-6b52-4f8e-8115-44018f6713c4" />
+
+
