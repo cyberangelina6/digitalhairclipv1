@@ -30,8 +30,8 @@ Insulate the joints (Kapton tape or electrical tape) and secure the battery and 
 
 # Software setup
 - Arduino IDE
-- Board package: esp32 by Espressif Systems, version [fill in]
-  - Board: ESP32S3 Dev Module, with the settings from LilyGO's T-Display S3 README [fill in your exact settings]
+- Board package: esp32 by Espressif Systems
+  - Board: ESP32S3 Dev Module, with the settings from LilyGO's T-Display S3
 - Libraries:
   - TFT_eSPI and its dependencies (OneButton, etc.): use the lib folder from LilyGO's T-Display S3 repository, copied into your Arduino libraries folder. Do not install TFT_eSPI from the Library   Manager, since that version isn't configured for this board.
   - Adafruit NeoPixel (matrix clip)
